@@ -1,6 +1,6 @@
 # lights-out
 
-This template should help get you started developing with Vue 3 in Vite.
+Find the way out of the dark.
 
 ## Recommended IDE Setup
 
